@@ -45,7 +45,7 @@
   <a href="https://github.com/0xDanW" target="blank">
     <img src="https://img.shields.io/badge/Github-22272e?style=for-the-badge&logo=github&logoColor=white" alt="Github" />
   </a>
-  <a href=https://www.instagram.com/danielwyh_/">
+  <a href=https://www.instagram.com/danwyh_/">
     <img src="https://img.shields.io/badge/Instagram-A020F0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
